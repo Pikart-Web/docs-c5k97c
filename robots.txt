@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://docs-iripk2.saturadar88.shop/sitemap.xml
